@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fionakwok88.github.io/sitemap.xml
